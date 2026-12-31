@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.1](https://github.com/seuros/shed_machines/compare/shed-machines-v0.6.0...shed-machines-v0.6.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([2793705](https://github.com/seuros/shed_machines/commit/27937057b6e1071bf2cc9a8db2fbdde3dc327e1f))
+
 ## [0.6.0](https://github.com/seuros/shed_machines/compare/shed-machines-v0.5.0...shed-machines-v0.6.0) (2026-11-24)
 
 
